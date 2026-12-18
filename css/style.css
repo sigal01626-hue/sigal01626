@@ -444,3 +444,674 @@ body {
 .site-nav a:hover {
   text-decoration: underline;
 }
+/* ===== Страница «О сайте» (улучшенное оформление) ===== */
+
+.about-page {
+  max-width: 900px;
+}
+
+/* Шапка с градиентом */
+.about-hero {
+  background: linear-gradient(135deg, #ffffff 0%, #f3f7ff 100%);
+  border: 1px solid #dbe6f5;
+  border-radius: 20px;
+  padding: 40px 36px;
+  margin: 20px 0 40px;
+  box-shadow: 0 10px 30px rgba(3, 102, 214, 0.08);
+}
+
+.about-hero h1 {
+  font-size: clamp(2.2rem, 4vw, 3rem);
+  line-height: 1.05;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: #14171a;
+  margin: 14px 0 16px;
+}
+
+.about-hero-lead {
+  font-size: 1.18rem;
+  line-height: 1.55;
+  color: #495469;
+  max-width: 64ch;
+}
+
+.about-hero-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 22px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 1px solid #d0d7de;
+  color: #3d4856;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+/* Основной текст */
+.about-body {
+  padding: 0 4px;
+}
+
+.about-body h2 {
+  font-size: 1.45rem;
+  font-weight: 700;
+  margin: 40px 0 14px;
+  color: #14171a;
+  letter-spacing: -0.01em;
+}
+
+.about-body p {
+  margin-bottom: 16px;
+  font-size: 1.03rem;
+  line-height: 1.7;
+  color: #2c3643;
+}
+
+.about-list {
+  margin: 0 0 18px 20px;
+  padding: 0;
+}
+
+.about-list li {
+  margin-bottom: 10px;
+  font-size: 1.03rem;
+  line-height: 1.6;
+  color: #2c3643;
+}
+
+/* Карточки принципов */
+.principles-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin: 10px 0 22px;
+}
+
+.principle-card {
+  background: #ffffff;
+  border: 1px solid #e6ebf1;
+  border-radius: 14px;
+  padding: 22px 22px 20px;
+  box-shadow: 0 2px 8px rgba(16, 24, 40, 0.04);
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.principle-card:hover {
+  box-shadow: 0 8px 20px rgba(16, 24, 40, 0.08);
+  transform: translateY(-2px);
+}
+
+.principle-icon {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #0366d6;
+  margin-bottom: 8px;
+}
+
+.principle-card h3 {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: #14171a;
+  margin-bottom: 8px;
+}
+
+.principle-card p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #57606a;
+  margin: 0;
+}
+
+/* Блок правил рекламы */
+.rules-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin: 16px 0 22px;
+}
+
+.rule-item {
+  background: #f8fafc;
+  border: 1px solid #e6ebf1;
+  border-radius: 12px;
+  padding: 18px 18px 16px;
+}
+
+.rule-item-wide {
+  grid-column: 1 / -1;
+}
+
+.rule-item h3 {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: #14171a;
+  margin-bottom: 6px;
+}
+
+.rule-item p {
+  font-size: 0.93rem;
+  line-height: 1.55;
+  color: #57606a;
+  margin: 0;
+}
+
+.about-note {
+  padding: 18px 20px;
+  background: #fff;
+  border-left: 4px solid #0366d6;
+  border-radius: 8px;
+  font-size: 1rem;
+  color: #2c3643;
+}
+
+/* Карточка формы */
+.contact-card {
+  background: #ffffff;
+  border: 1px solid #dbe6f5;
+  border-radius: 20px;
+  padding: 36px;
+  margin: 56px 0 90px;
+  box-shadow: 0 12px 32px rgba(16, 24, 40, 0.08);
+}
+
+.contact-card-header {
+  margin-bottom: 24px;
+}
+
+.contact-card-header h2 {
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: #14171a;
+  margin-bottom: 6px;
+}
+
+.contact-card-header p {
+  color: #57606a;
+  font-size: 0.98rem;
+  margin: 0;
+}
+
+.contact-form .form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+.form-field label {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: #24292f;
+  margin-bottom: 6px;
+}
+
+.form-field input,
+.form-field textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d0d7de;
+  border-radius: 10px;
+  font: inherit;
+  font-size: 0.98rem;
+  background: #f9fafb;
+  color: #14171a;
+  transition: border-color 0.15s, box-shadow 0.15s, background 0.15s;
+}
+
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+  color: #9aa4af;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+  outline: none;
+  background: #ffffff;
+  border-color: #0366d6;
+  box-shadow: 0 0 0 3px rgba(3, 102, 214, 0.15);
+}
+
+.form-field textarea {
+  resize: vertical;
+  min-height: 130px;
+}
+
+.submit-btn {
+  display: inline-block;
+  padding: 13px 26px;
+  background: linear-gradient(135deg, #0366d6, #1f7fe0);
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font: inherit;
+  font-size: 0.98rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(3, 102, 214, 0.25);
+  transition: background 0.15s, transform 0.1s, box-shadow 0.15s;
+}
+
+.submit-btn:hover {
+  background: linear-gradient(135deg, #0256b3, #1972cc);
+  box-shadow: 0 6px 18px rgba(3, 102, 214, 0.35);
+}
+
+.submit-btn:active {
+  transform: translateY(1px);
+}
+
+/* Адаптив */
+@media (max-width: 720px) {
+  .about-hero {
+    padding: 28px 20px;
+  }
+
+  .principles-grid,
+  .rules-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-card {
+    padding: 24px 18px;
+  }
+
+  .contact-form .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
+/* ===== Страница «О сайте» (premium-оформление) ===== */
+
+.about-page {
+  max-width: 920px;
+}
+
+/* Тёмная акцентная шапка */
+.about-hero {
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(circle at 80% 20%, #153a6b 0%, #0e1c33 45%, #0a1424 100%);
+  border-radius: 24px;
+  padding: 48px 40px 42px;
+  margin: 20px 0 44px;
+  color: #ffffff;
+  box-shadow: 0 20px 50px rgba(10, 20, 36, 0.28);
+}
+
+.about-hero-glow {
+  position: absolute;
+  width: 360px;
+  height: 360px;
+  right: -90px;
+  top: -120px;
+  background: radial-gradient(circle, rgba(56, 139, 253, 0.45), transparent 70%);
+  filter: blur(10px);
+  pointer-events: none;
+}
+
+.about-hero h1 {
+  position: relative;
+  font-size: clamp(2.2rem, 4.4vw, 3.2rem);
+  line-height: 1.05;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: #ffffff;
+  margin: 14px 0 16px;
+}
+
+.about-hero-lead {
+  position: relative;
+  font-size: 1.18rem;
+  line-height: 1.55;
+  color: #c7d6ea;
+  max-width: 62ch;
+}
+
+.about-hero-badges {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 24px;
+}
+
+.tag-light {
+  background: rgba(255, 255, 255, 0.14);
+  color: #dce9fb;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.badge-dark {
+  display: inline-block;
+  padding: 5px 13px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #cfe0f5;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+/* Основной текст */
+.about-body {
+  padding: 0 4px;
+}
+
+.about-body h2 {
+  position: relative;
+  font-size: 1.45rem;
+  font-weight: 700;
+  margin: 44px 0 16px;
+  color: #14171a;
+  letter-spacing: -0.01em;
+  padding-left: 14px;
+}
+
+.about-body h2::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.25em;
+  bottom: 0.25em;
+  width: 4px;
+  border-radius: 4px;
+  background: linear-gradient(180deg, #0366d6, #38bdf8);
+}
+
+.about-body p {
+  margin-bottom: 16px;
+  font-size: 1.03rem;
+  line-height: 1.7;
+  color: #2c3643;
+}
+
+/* Вводная карточка */
+.about-intro-card {
+  background: #ffffff;
+  border: 1px solid #e3ebf5;
+  border-radius: 16px;
+  padding: 22px 24px;
+  box-shadow: 0 4px 16px rgba(16, 24, 40, 0.05);
+}
+
+.about-intro-card p {
+  margin: 0;
+}
+
+/* Чипы тематик */
+.about-topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 6px 0 20px;
+}
+
+.topic-chip {
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #eef4fc;
+  border: 1px solid #d6e4f7;
+  color: #1f4f8f;
+  font-size: 0.86rem;
+  font-weight: 500;
+}
+
+/* Карточки принципов */
+.principles-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin: 8px 0 22px;
+}
+
+.principle-card {
+  position: relative;
+  background: #ffffff;
+  border: 1px solid #e6ebf1;
+  border-radius: 16px;
+  padding: 24px 22px 20px;
+  box-shadow: 0 2px 10px rgba(16, 24, 40, 0.04);
+  transition: box-shadow 0.2s, transform 0.2s, border-color 0.2s;
+}
+
+.principle-card:hover {
+  border-color: #c8d9f0;
+  box-shadow: 0 10px 26px rgba(16, 24, 40, 0.09);
+  transform: translateY(-2px);
+}
+
+.principle-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #e8f1fd, #d4e6fb);
+  color: #0366d6;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  margin-bottom: 12px;
+}
+
+.principle-card h3 {
+  font-size: 1.03rem;
+  font-weight: 700;
+  color: #14171a;
+  margin-bottom: 8px;
+}
+
+.principle-card p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #57606a;
+  margin: 0;
+}
+
+/* Карточка аудитории */
+.audience-card {
+  background: linear-gradient(135deg, #f6faff, #eef5ff);
+  border: 1px solid #dbe6f5;
+  border-radius: 16px;
+  padding: 20px 24px;
+  margin-bottom: 16px;
+}
+
+.audience-card p {
+  margin: 0;
+}
+
+/* Блок правил рекламы */
+.rules-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin: 16px 0 22px;
+}
+
+.rule-item {
+  background: #f8fafc;
+  border: 1px solid #e6ebf1;
+  border-radius: 14px;
+  padding: 20px 18px 16px;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.rule-item:hover {
+  background: #f2f7ff;
+  border-color: #c8d9f0;
+}
+
+.rule-item-wide {
+  grid-column: 1 / -1;
+}
+
+.rule-item h3 {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: #14171a;
+  margin-bottom: 6px;
+}
+
+.rule-item p {
+  font-size: 0.93rem;
+  line-height: 1.55;
+  color: #57606a;
+  margin: 0;
+}
+
+.about-note {
+  padding: 18px 22px;
+  background: #ffffff;
+  border-left: 4px solid #0366d6;
+  border-radius: 10px;
+  font-size: 1rem;
+  color: #2c3643;
+  box-shadow: 0 2px 10px rgba(16, 24, 40, 0.04);
+}
+
+/* Форма */
+.contact-card {
+  position: relative;
+  background: #ffffff;
+  border: 1px solid #dbe6f5;
+  border-radius: 24px;
+  padding: 40px 38px;
+  margin: 56px 0 90px;
+  box-shadow: 0 18px 44px rgba(16, 24, 40, 0.1);
+}
+
+.contact-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 6px;
+  border-radius: 24px 24px 0 0;
+  background: linear-gradient(90deg, #0366d6, #38bdf8);
+}
+
+.contact-card-header {
+  margin-bottom: 26px;
+}
+
+.contact-card-header h2 {
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: #14171a;
+  margin-bottom: 6px;
+}
+
+.contact-card-header p {
+  color: #57606a;
+  font-size: 0.98rem;
+  margin: 0;
+}
+
+.contact-form .form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+.form-field label {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: #24292f;
+  margin-bottom: 6px;
+}
+
+.form-field input,
+.form-field textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d0d7de;
+  border-radius: 10px;
+  font: inherit;
+  font-size: 0.98rem;
+  background: #f9fafb;
+  color: #14171a;
+  transition: border-color 0.15s, box-shadow 0.15s, background 0.15s;
+}
+
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+  color: #9aa4af;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+  outline: none;
+  background: #ffffff;
+  border-color: #0366d6;
+  box-shadow: 0 0 0 3px rgba(3, 102, 214, 0.15);
+}
+
+.form-field textarea {
+  resize: vertical;
+  min-height: 130px;
+}
+
+.submit-btn {
+  display: inline-block;
+  padding: 13px 28px;
+  background: linear-gradient(135deg, #0366d6, #1f7fe0);
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font: inherit;
+  font-size: 0.98rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(3, 102, 214, 0.28);
+  transition: background 0.15s, transform 0.1s, box-shadow 0.15s;
+}
+
+.submit-btn:hover {
+  background: linear-gradient(135deg, #0256b3, #1972cc);
+  box-shadow: 0 8px 22px rgba(3, 102, 214, 0.38);
+}
+
+.submit-btn:active {
+  transform: translateY(1px);
+}
+
+/* Адаптив */
+@media (max-width: 720px) {
+  .about-hero {
+    padding: 30px 22px;
+  }
+
+  .principles-grid,
+  .rules-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-card {
+    padding: 28px 20px;
+  }
+
+  .contact-form .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
