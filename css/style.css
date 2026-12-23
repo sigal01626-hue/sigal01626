@@ -1115,3 +1115,95 @@ body {
     gap: 0;
   }
 }
+/* ===== Рекламный баннер ===== */
+
+.ad-banner {
+  background: linear-gradient(135deg, #f6faff 0%, #eef5ff 100%);
+  border: 1px solid #dbe6f5;
+  border-radius: 16px;
+  padding: 24px 28px;
+  margin: 0 0 32px;
+  box-shadow: 0 4px 18px rgba(16, 24, 40, 0.05);
+}
+
+.ad-banner-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+.ad-label {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 1px solid #d0d7de;
+  color: #6b7280;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.ad-banner-text h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #14171a;
+  margin-bottom: 8px;
+  line-height: 1.25;
+}
+
+.ad-banner-text p {
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: #4b5768;
+  max-width: 62ch;
+  margin: 0;
+}
+
+.ad-banner-action {
+  flex-shrink: 0;
+}
+
+.ad-banner-btn {
+  display: inline-block;
+  padding: 12px 22px;
+  background: linear-gradient(135deg, #0366d6, #1f7fe0);
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(3, 102, 214, 0.25);
+  transition: background 0.15s, box-shadow 0.15s, transform 0.1s;
+}
+
+.ad-banner-btn:hover {
+  background: linear-gradient(135deg, #0256b3, #1972cc);
+  box-shadow: 0 8px 22px rgba(3, 102, 214, 0.35);
+}
+
+.ad-banner-btn:active {
+  transform: translateY(1px);
+}
+
+.ad-disclosure {
+  margin-top: 14px;
+  font-size: 0.78rem;
+  color: #8b949e;
+  margin-bottom: 0;
+}
+
+@media (max-width: 720px) {
+  .ad-banner {
+    padding: 20px 18px;
+  }
+
+  .ad-banner-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+}
